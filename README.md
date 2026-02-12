@@ -1,0 +1,2 @@
+# BinanceBotAPI
+Binance Futures Testnet
